@@ -1,0 +1,52 @@
+[
+  {
+    "pergunta": "Qual é o nome do filme dirigido por Christopher Nolan lançado em 2014?",
+    "alternativas": ["A Origem", "Interestelar", "Tenet", "Dunkirk"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Quem é o personagem principal de Interestelar?",
+    "alternativas": ["Cooper", "Brand", "Murph", "TARS"],
+    "correta": 0
+  },
+  {
+    "pergunta": "Qual é a profissão de Cooper no início do filme?",
+    "alternativas": ["Professor", "Engenheiro e fazendeiro", "Astronauta aposentado", "Médico"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Qual é o nome da filha de Cooper?",
+    "alternativas": ["Jessica", "Murph", "Amelia", "Lois"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Qual é o objetivo principal da missão em Interestelar?",
+    "alternativas": ["Encontrar vida alienígena", "Salvar a Terra", "Construir robôs", "Explorar Marte"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Qual destes personagens é um robô no filme?",
+    "alternativas": ["Doyle", "Romilly", "TARS", "Cooper"],
+    "correta": 2
+  },
+  {
+    "pergunta": "Qual fenômeno espacial é muito importante na história?",
+    "alternativas": ["Supernova", "Buraco negro", "Cometa", "Asteroide"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Como se chama o buraco negro em Interestelar?",
+    "alternativas": ["Gargantua", "Saturno", "Andrômeda", "Nebulosa X"],
+    "correta": 0
+  },
+  {
+    "pergunta": "Quem dirigiu o filme Interestelar?",
+    "alternativas": ["Steven Spielberg", "James Cameron", "Christopher Nolan", "Tim Burton"],
+    "correta": 2
+  },
+  {
+    "pergunta": "Qual é o gênero principal de Interestelar?",
+    "alternativas": ["Terror", "Comédia", "Ficção científica", "Romance"],
+    "correta": 2
+  }
+]
